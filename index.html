@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Handmade - Milliy va zamonaviy liboslar</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Custom Configuration for requested breakpoints -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: {
+              'phone': '320px',    /* 767px gacha */
+              'tablet': '768px',   /* 768px - 1199px */
+              'desktop': '1200px', /* 1200px + */
+            },
+            colors: {
+              brand: {
+                orange: '#FF6B00',
+                purple: '#7C3AED',
+                yellow: '#FFFE00',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+      /* Global Styles */
+      * {
+        font-family: 'Inter', sans-serif;
+        -webkit-tap-highlight-color: transparent;
+        box-sizing: border-box;
+      }
+      
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #f9fafb;
+        color: #111827;
+        overflow-x: hidden;
+      }
+
+      /* Scrollbar styling */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #d1d5db;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #9ca3af;
+      }
+
+      /* Smooth transitions for interactive elements */
+      button, a {
+        transition: all 0.2s ease-in-out;
+      }
+    </style>
+
+    <!-- Import Map for ES Modules (React 19) -->
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+  </head>
+  <body class="selection:bg-orange-100 selection:text-brand-orange">
+    <!-- Root application container -->
+    <div id="root"></div>
+
+    <!-- Main Entry Point -->
+    <script type="module" src="index.tsx"></script>
+  </body>
+</html>
